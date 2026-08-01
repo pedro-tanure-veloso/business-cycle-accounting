@@ -1,47 +1,39 @@
 {
-  "quarter": "2025Q3",
-  "macro_quarter": "2026Q1",
+  "quarter": "2025Q4",
+  "macro_quarter": "2026Q2",
   "macro_overview": {
-    "gdp_growth_qoq": 0.005209,
-    "gdp_growth_yoy": -0.0106,
+    "gdp_growth_qoq": 0.003729,
+    "gdp_growth_yoy": -0.0171,
     "components": {
       "consumption": {
-        "growth_qoq": 0.001248,
-        "contribution_to_gdp": 0.37
+        "growth_qoq": 0.007906,
+        "contribution_to_gdp": 2.12
       },
       "investment": {
-        "growth_qoq": 0.01919,
-        "contribution_to_gdp": 1.35
+        "growth_qoq": 0.007417,
+        "contribution_to_gdp": 0.53
       },
       "government": {
-        "growth_qoq": 0.010823,
-        "contribution_to_gdp": 0.74
+        "growth_qoq": -0.002006,
+        "contribution_to_gdp": -0.14
       },
       "exports": {
-        "growth_qoq": 0.026202,
-        "contribution_to_gdp": -0.37
+        "growth_qoq": 0.011065,
+        "contribution_to_gdp": -1.01
       },
       "imports": {
-        "growth_qoq": 0.028278,
+        "growth_qoq": 0.027587,
         "contribution_to_gdp": 0
       }
     },
     "historical_percentiles": {
-      "gdp": 68,
-      "investment": 49,
-      "consumption": 63
+      "gdp": 57,
+      "investment": 46,
+      "consumption": 56
     }
   },
   "time_series": {
     "demand_contributions": [
-      {
-        "quarter": "2024Q2",
-        "A_Consumption": 2.61,
-        "B_Investment": 1.44,
-        "C_Government": 0.57,
-        "D_Exports": -1.04,
-        "Total GDP Growth": 3.6
-      },
       {
         "quarter": "2024Q3",
         "A_Consumption": 2.66,
@@ -97,6 +89,14 @@
         "C_Government": 0.74,
         "D_Exports": -0.37,
         "Total GDP Growth": 2.1
+      },
+      {
+        "quarter": "2026Q2",
+        "A_Consumption": 2.12,
+        "B_Investment": 0.53,
+        "C_Government": -0.14,
+        "D_Exports": -1.01,
+        "Total GDP Growth": 1.5
       }
     ],
     "supply_contributions": []
@@ -104,31 +104,31 @@
   "wedge_decomposition": {
     "current_levels": {
       "efficiency": {
-        "sd_from_mean": -1.24,
-        "percentile": 3,
-        "trend": "improved"
-      },
-      "labor": {
-        "sd_from_mean": -0.99,
-        "percentile": 22,
+        "sd_from_mean": -1.48,
+        "percentile": 0,
         "trend": "worsened"
       },
+      "labor": {
+        "sd_from_mean": -1.08,
+        "percentile": 14,
+        "trend": "improved"
+      },
       "investment": {
-        "sd_from_mean": -0.69,
-        "percentile": 23,
+        "sd_from_mean": -0.81,
+        "percentile": 10,
         "trend": "improved"
       },
       "government": {
-        "sd_from_mean": -0.19,
-        "percentile": 47,
-        "trend": "worsened"
+        "sd_from_mean": -0.51,
+        "percentile": 31,
+        "trend": "improved"
       }
     },
     "f_statistics": {
-      "efficiency": 0.61,
+      "efficiency": 0.7,
       "labor": 0.08,
-      "investment": 0.16,
-      "government": 0.16
+      "investment": 0.1,
+      "government": 0.11
     },
     "cf_time_series": [
       {
@@ -142,7 +142,7 @@
       {
         "quarter": "2023Q2",
         "Data": 99.82,
-        "Efficiency": 99.99,
+        "Efficiency": 99.98,
         "Labor": 99.8,
         "Investment": 100.09,
         "Government": 99.91
@@ -150,15 +150,15 @@
       {
         "quarter": "2023Q3",
         "Data": 100.15,
-        "Efficiency": 100.22,
+        "Efficiency": 100.23,
         "Labor": 99.56,
         "Investment": 100.16,
-        "Government": 100.13
+        "Government": 100.12
       },
       {
         "quarter": "2023Q4",
         "Data": 100.26,
-        "Efficiency": 100.39,
+        "Efficiency": 100.4,
         "Labor": 99.53,
         "Investment": 100.12,
         "Government": 100.1
@@ -177,7 +177,7 @@
         "Efficiency": 100.61,
         "Labor": 99.5,
         "Investment": 99.99,
-        "Government": 99.94
+        "Government": 99.95
       },
       {
         "quarter": "2024Q3",
@@ -189,7 +189,7 @@
       },
       {
         "quarter": "2024Q4",
-        "Data": 100.63,
+        "Data": 100.64,
         "Efficiency": 100.9,
         "Labor": 99.84,
         "Investment": 99.65,
@@ -197,85 +197,92 @@
       },
       {
         "quarter": "2025Q1",
-        "Data": 99.68,
-        "Efficiency": 99.52,
-        "Labor": 100.76,
+        "Data": 99.65,
+        "Efficiency": 99.49,
+        "Labor": 100.74,
         "Investment": 100.04,
-        "Government": 99.08
+        "Government": 99.1
       },
       {
         "quarter": "2025Q2",
-        "Data": 99.63,
-        "Efficiency": 99.27,
-        "Labor": 100.16,
-        "Investment": 99.93,
+        "Data": 99.57,
+        "Efficiency": 99.25,
+        "Labor": 100.11,
+        "Investment": 99.94,
         "Government": 99.95
       },
       {
         "quarter": "2025Q3",
-        "Data": 99.5,
-        "Efficiency": 99.52,
-        "Labor": 99.32,
-        "Investment": 100.02,
+        "Data": 99.54,
+        "Efficiency": 99.54,
+        "Labor": 99.36,
+        "Investment": 100.0,
         "Government": 100.29
+      },
+      {
+        "quarter": "2025Q4",
+        "Data": 98.91,
+        "Efficiency": 98.72,
+        "Labor": 99.57,
+        "Investment": 100.15,
+        "Government": 100.11
       }
     ]
   },
   "hypothesis_layer": {
-    "pattern_identification": "Over the 7-quarter window (2023Q1-2025Q3), output fluctuations were modest, with an observed data range of 1.1. The primary dynamic observed was a consistent drag from the labor wedge, which averaged -0.2 below baseline, partially offset by a minor positive contribution from the efficiency wedge (+0.1). The government wedge also exerted a slight contractionary pressure (-0.1), while the investment wedge's influence was balanced and largely neutral (-0.0). Importantly, all wedges were operating below their long-run means in 2025Q3, indicating a broad contractionary environment for the underlying drivers of the economy, despite the relatively flat observed output path. The f-statistic for efficiency (0.61) should be interpreted cautiously due to the small data range, as its mean deviation was minor.",
+    "pattern_identification": "The US economy experienced a period of relative output stability from 2023Q1 to 2025Q4, marked by a small observed data range. While all wedges are currently below their historical averages, their net average impact on output over this window was largely balanced or reverting, implying no strong, persistent expansionary or contractionary pull from most factors. The only exception is the Labor wedge, which exerted a modest net contractionary influence. The high f-statistic for the Efficiency wedge is interpreted as an artifact of the flat observed data, rather than evidence of it being the primary driver of economic fluctuations during this particular window.",
     "candidate_mechanisms": [
       {
         "wedge": "Labor",
-        "mechanism": "Search and matching frictions in the labor market, leading to persistent unemployment or reduced labor force participation, and potentially sticky wages preventing rapid adjustment to shocks.",
+        "mechanism": "Labor market frictions or disincentives",
         "citations": [
           "Mortensen & Pissarides (1994)",
-          "Hall (2005)"
+          "Chari, Kehoe, McGrattan (2007)"
         ],
-        "reasoning": "The labor wedge's consistent negative average pull and currently below-mean deviation suggest underlying frictions that prevent the efficient allocation or utilization of labor, reducing aggregate labor input over the evaluation period. High unemployment, reduced job openings, or labor hoarding could manifest through this wedge."
+        "reasoning": "The modest negative mean deviation for the Labor wedge over the window, coupled with its current below-average stance, points to persistent frictions or disincentives in the labor market that are subtly dragging on economic activity."
       },
       {
         "wedge": "Efficiency",
-        "mechanism": "Slowdown in total factor productivity growth or increased misallocation of resources across firms and sectors, hindering overall economic efficiency.",
+        "mechanism": "Slowdown in TFP growth or supply-side frictions",
         "citations": [
-          "Chari, Kehoe, McGrattan (2007)",
-          "Restuccia & Rogerson (2008)"
+          "Chari, Kehoe, McGrattan (2007)"
         ],
-        "reasoning": "Despite a slight positive average contribution, the efficiency wedge is currently significantly below its mean, indicating a depressed state. A persistent drag could stem from a lack of technological innovation, regulatory hurdles, or an inefficient reallocation of capital and labor among productive units, affecting overall TFP."
+        "reasoning": "Despite its balanced mean deviation across the window, the Efficiency wedge's current significant negative deviation indicates underlying challenges with aggregate productivity or resource utilization, which could be masked by the short-term output stability."
       },
       {
         "wedge": "Investment",
-        "mechanism": "Tightening financial conditions or increased uncertainty that deters firms from undertaking new capital expenditures, despite a neutral average impact over the period.",
+        "mechanism": "Elevated uncertainty, credit market imperfections, or high cost of capital",
         "citations": [
           "Bernanke, Gertler, Gilchrist (1999)",
-          "Jermann (1998)"
+          "Chari, Kehoe, McGrattan (2007)"
         ],
-        "reasoning": "Although the investment wedge's mean deviation was negligible, its current state is below its historical mean. This could point to credit market imperfections, increased cost of capital, or heightened uncertainty regarding future demand or policy, which could limit capital formation, even if its average effect on output was balanced."
+        "reasoning": "Although its mean deviation was negligible over the window, the Investment wedge's current below-average position suggests ongoing headwinds to capital formation, potentially related to credit conditions or business confidence."
       },
       {
         "wedge": "Government",
-        "mechanism": "Contractionary fiscal policy or an increase in distortionary taxes that reduces private sector activity.",
+        "mechanism": "Fiscal drag or increased regulatory burden",
         "citations": [
-          "Baxter & King (1993)"
+          "Chari, Kehoe, McGrattan (2007)"
         ],
-        "reasoning": "The slight negative average pull of the government wedge suggests that government spending or taxation policies, or changes therein, have, on average, exerted a modest drag on output during the window. A lower-than-average government activity or higher effective tax rates could explain this."
+        "reasoning": "While the Government wedge showed a balanced mean effect over the window, its current below-average position may reflect a mild contractionary stance in fiscal policy or an increase in distortionary regulations that slightly weigh on the economy."
       }
     ],
     "what_to_watch": [
       {
-        "mechanism": "Labor market frictions",
-        "indicator": "Unemployment rate, labor force participation rate, JOLTS job openings, wage growth, initial jobless claims"
+        "mechanism": "Labor market frictions or disincentives",
+        "indicator": "Job openings, labor force participation rates, wage growth, unemployment rates, and survey data on hiring difficulties."
       },
       {
-        "mechanism": "Productivity and resource allocation",
-        "indicator": "Total Factor Productivity (TFP) measures, business dynamism indicators (firm entry/exit rates), capacity utilization"
+        "mechanism": "Slowdown in TFP growth or supply-side frictions",
+        "indicator": "Nonfarm business productivity statistics, capacity utilization rates, supply chain pressure indices, and business surveys on technology adoption and process innovation."
       },
       {
-        "mechanism": "Financial conditions and investment",
-        "indicator": "Corporate bond yields, loan growth, equity market volatility, business fixed investment (non-residential), ISM New Orders"
+        "mechanism": "Elevated uncertainty, credit market imperfections, or high cost of capital",
+        "indicator": "Business fixed investment data, real interest rates, corporate credit spreads, bank lending surveys, and measures of economic policy uncertainty."
       },
       {
-        "mechanism": "Fiscal policy",
-        "indicator": "Government consumption and investment (NIPA), tax revenue data, federal budget balance, legislative updates on fiscal policy"
+        "mechanism": "Fiscal drag or increased regulatory burden",
+        "indicator": "Government spending and revenue data, legislative activity related to taxation or regulation, and consumer/business sentiment regarding fiscal policy."
       }
     ]
   }
