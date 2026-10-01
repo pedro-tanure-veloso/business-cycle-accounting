@@ -2,101 +2,101 @@
   "quarter": "2025Q4",
   "macro_quarter": "2026Q2",
   "macro_overview": {
-    "gdp_growth_qoq": 0.003729,
-    "gdp_growth_yoy": -0.0171,
+    "gdp_growth_qoq": 0.005455,
+    "gdp_growth_yoy": -0.0161,
     "components": {
       "consumption": {
-        "growth_qoq": 0.008394,
-        "contribution_to_gdp": 2.31
+        "growth_qoq": 0.009368,
+        "contribution_to_gdp": 2.51
       },
       "investment": {
-        "growth_qoq": 0.006683,
-        "contribution_to_gdp": 0.48
+        "growth_qoq": 0.011307,
+        "contribution_to_gdp": 0.82
       },
       "government": {
-        "growth_qoq": -0.002509,
-        "contribution_to_gdp": -0.16
+        "growth_qoq": -0.00025,
+        "contribution_to_gdp": -0.01
       },
       "exports": {
-        "growth_qoq": 0.011065,
-        "contribution_to_gdp": -1.14
+        "growth_qoq": 0.012272,
+        "contribution_to_gdp": -1.1
       },
       "imports": {
-        "growth_qoq": 0.029884,
+        "growth_qoq": 0.030112,
         "contribution_to_gdp": 0
       }
     },
     "historical_percentiles": {
-      "gdp": 57,
-      "investment": 46,
-      "consumption": 56
+      "gdp": 60,
+      "investment": 57,
+      "consumption": 51
     }
   },
   "time_series": {
     "demand_contributions": [
       {
         "quarter": "2024Q3",
-        "A_Consumption": 2.66,
-        "B_Investment": 0.18,
-        "C_Government": 0.92,
-        "D_Exports": -0.41,
-        "Total GDP Growth": 3.3
+        "A_Consumption": 2.48,
+        "B_Investment": 0.57,
+        "C_Government": 0.89,
+        "D_Exports": -0.78,
+        "Total GDP Growth": 3.2
       },
       {
         "quarter": "2024Q4",
-        "A_Consumption": 2.61,
-        "B_Investment": -1.26,
-        "C_Government": 0.57,
-        "D_Exports": -0.06,
-        "Total GDP Growth": 1.9
+        "A_Consumption": 2.84,
+        "B_Investment": -0.89,
+        "C_Government": 0.61,
+        "D_Exports": -0.15,
+        "Total GDP Growth": 2.4
       },
       {
         "quarter": "2025Q1",
-        "A_Consumption": 0.42,
-        "B_Investment": 3.79,
-        "C_Government": -0.17,
-        "D_Exports": -4.68,
-        "Total GDP Growth": -0.6
+        "A_Consumption": 0.44,
+        "B_Investment": 3.86,
+        "C_Government": -0.12,
+        "D_Exports": -4.04,
+        "Total GDP Growth": 0.1
       },
       {
         "quarter": "2025Q2",
-        "A_Consumption": 1.68,
-        "B_Investment": -2.66,
-        "C_Government": -0.01,
-        "D_Exports": 4.83,
-        "Total GDP Growth": 3.8
+        "A_Consumption": 1.43,
+        "B_Investment": -2.3,
+        "C_Government": 0.4,
+        "D_Exports": 4.49,
+        "Total GDP Growth": 4.0
       },
       {
         "quarter": "2025Q3",
-        "A_Consumption": 2.34,
-        "B_Investment": 0.03,
-        "C_Government": 0.38,
-        "D_Exports": 1.62,
-        "Total GDP Growth": 4.4
+        "A_Consumption": 2.45,
+        "B_Investment": 0.15,
+        "C_Government": 0.28,
+        "D_Exports": 1.0,
+        "Total GDP Growth": 3.9
       },
       {
         "quarter": "2025Q4",
-        "A_Consumption": 1.3,
-        "B_Investment": 0.4,
-        "C_Government": -0.99,
-        "D_Exports": -0.22,
-        "Total GDP Growth": 0.5
+        "A_Consumption": 1.28,
+        "B_Investment": 0.19,
+        "C_Government": -1.01,
+        "D_Exports": -0.25,
+        "Total GDP Growth": 0.2
       },
       {
         "quarter": "2026Q1",
-        "A_Consumption": 0.37,
-        "B_Investment": 1.35,
-        "C_Government": 0.74,
-        "D_Exports": -0.37,
-        "Total GDP Growth": 2.1
+        "A_Consumption": 0.49,
+        "B_Investment": 1.25,
+        "C_Government": 0.8,
+        "D_Exports": -0.04,
+        "Total GDP Growth": 2.5
       },
       {
         "quarter": "2026Q2",
-        "A_Consumption": 2.31,
-        "B_Investment": 0.48,
-        "C_Government": -0.16,
-        "D_Exports": -1.14,
-        "Total GDP Growth": 1.5
+        "A_Consumption": 2.51,
+        "B_Investment": 0.82,
+        "C_Government": -0.01,
+        "D_Exports": -1.1,
+        "Total GDP Growth": 2.2
       }
     ],
     "supply_contributions": []
@@ -104,31 +104,31 @@
   "wedge_decomposition": {
     "current_levels": {
       "efficiency": {
-        "sd_from_mean": -1.48,
+        "sd_from_mean": -1.41,
         "percentile": 0,
         "trend": "worsened"
       },
       "labor": {
-        "sd_from_mean": -1.08,
-        "percentile": 14,
+        "sd_from_mean": -1.03,
+        "percentile": 17,
         "trend": "improved"
       },
       "investment": {
-        "sd_from_mean": -0.82,
-        "percentile": 10,
+        "sd_from_mean": -0.93,
+        "percentile": 7,
         "trend": "improved"
       },
       "government": {
-        "sd_from_mean": -0.51,
-        "percentile": 31,
+        "sd_from_mean": -0.43,
+        "percentile": 35,
         "trend": "improved"
       }
     },
     "f_statistics": {
-      "efficiency": 0.7,
-      "labor": 0.08,
-      "investment": 0.11,
-      "government": 0.11
+      "efficiency": 0.71,
+      "labor": 0.06,
+      "investment": 0.1,
+      "government": 0.13
     },
     "cf_time_series": [
       {
@@ -141,93 +141,153 @@
       },
       {
         "quarter": "2023Q2",
-        "Data": 99.82,
-        "Efficiency": 99.98,
-        "Labor": 99.8,
-        "Investment": 100.09,
-        "Government": 99.91
+        "Data": 99.74,
+        "Efficiency": 99.9,
+        "Labor": 99.74,
+        "Investment": 100.14,
+        "Government": 99.92
       },
       {
         "quarter": "2023Q3",
-        "Data": 100.15,
-        "Efficiency": 100.23,
-        "Labor": 99.56,
-        "Investment": 100.16,
+        "Data": 100.04,
+        "Efficiency": 100.09,
+        "Labor": 99.52,
+        "Investment": 100.24,
         "Government": 100.12
       },
       {
         "quarter": "2023Q4",
-        "Data": 100.26,
-        "Efficiency": 100.4,
-        "Labor": 99.53,
-        "Investment": 100.13,
-        "Government": 100.1
+        "Data": 100.19,
+        "Efficiency": 100.29,
+        "Labor": 99.47,
+        "Investment": 100.19,
+        "Government": 100.12
       },
       {
         "quarter": "2024Q1",
-        "Data": 99.87,
+        "Data": 99.92,
         "Efficiency": 100.04,
-        "Labor": 99.56,
-        "Investment": 100.04,
-        "Government": 100.09
+        "Labor": 99.39,
+        "Investment": 100.14,
+        "Government": 100.2
       },
       {
         "quarter": "2024Q2",
-        "Data": 100.22,
-        "Efficiency": 100.61,
-        "Labor": 99.5,
-        "Investment": 99.99,
-        "Government": 99.95
+        "Data": 100.28,
+        "Efficiency": 100.63,
+        "Labor": 99.29,
+        "Investment": 100.11,
+        "Government": 100.08
       },
       {
         "quarter": "2024Q3",
-        "Data": 100.56,
+        "Data": 100.57,
         "Efficiency": 100.83,
-        "Labor": 99.71,
-        "Investment": 99.87,
-        "Government": 99.93
+        "Labor": 99.52,
+        "Investment": 100.01,
+        "Government": 99.98
       },
       {
         "quarter": "2024Q4",
-        "Data": 100.64,
-        "Efficiency": 100.9,
-        "Labor": 99.84,
-        "Investment": 99.65,
-        "Government": 99.99
+        "Data": 100.75,
+        "Efficiency": 101.02,
+        "Labor": 99.64,
+        "Investment": 99.79,
+        "Government": 100.04
       },
       {
         "quarter": "2025Q1",
-        "Data": 99.65,
-        "Efficiency": 99.48,
-        "Labor": 100.75,
-        "Investment": 100.04,
-        "Government": 99.1
+        "Data": 99.92,
+        "Efficiency": 99.79,
+        "Labor": 100.4,
+        "Investment": 100.16,
+        "Government": 99.28
       },
       {
         "quarter": "2025Q2",
-        "Data": 99.57,
-        "Efficiency": 99.24,
-        "Labor": 100.12,
-        "Investment": 99.94,
-        "Government": 99.95
+        "Data": 99.9,
+        "Efficiency": 99.58,
+        "Labor": 99.83,
+        "Investment": 100.09,
+        "Government": 100.07
       },
       {
         "quarter": "2025Q3",
-        "Data": 99.54,
-        "Efficiency": 99.54,
-        "Labor": 99.36,
-        "Investment": 100.01,
-        "Government": 100.29
+        "Data": 99.78,
+        "Efficiency": 99.82,
+        "Labor": 99.2,
+        "Investment": 100.15,
+        "Government": 100.26
       },
       {
         "quarter": "2025Q4",
-        "Data": 98.91,
-        "Efficiency": 98.72,
-        "Labor": 99.57,
-        "Investment": 100.15,
-        "Government": 100.11
+        "Data": 99.13,
+        "Efficiency": 98.99,
+        "Labor": 99.43,
+        "Investment": 100.28,
+        "Government": 100.05
       }
     ]
   },
-  "hypothesis_layer": {}
+  "hypothesis_layer": {
+    "pattern_identification": "The US economy between 2023Q1 and 2025Q4 experienced relatively contained output fluctuations, with an observed data range of 1.6. The primary driver of average output deviation over this period was a sustained contractionary pull from the Labor wedge, averaging -0.4 below baseline. This drag was partially offset by minor positive average contributions of +0.1 from both the Efficiency and Investment wedges, indicating some underlying strength that counteracted the labor market pressures. The Government wedge maintained a neutral average impact. While the Efficiency wedge accounted for the largest share of output fluctuation (f-statistic of 0.71), its net effect on the average level of output was only marginally positive, suggesting its movements closely tracked output but its overall average contribution was limited. The collective negative current standard deviations across all wedges indicate a general weakening trend by the end of the window, with Efficiency and Labor notably below their means.",
+    "candidate_mechanisms": [
+      {
+        "wedge": "Labor",
+        "mechanism": "Persistent labor market frictions, disincentives to work or hire, or structural shifts reducing effective labor input.",
+        "citations": [
+          "Mortensen & Pissarides (1994)",
+          "Shimer (2005)"
+        ],
+        "reasoning": "A significant and sustained negative mean deviation for the Labor wedge, coupled with a currently below-mean deviation, points to factors increasing the effective cost of labor or reducing its supply/utilization. This could stem from increased matching inefficiencies, shifts in labor taxation, or changes in the marginal rate of substitution between consumption and leisure."
+      },
+      {
+        "wedge": "Efficiency",
+        "mechanism": "Fluctuations in total factor productivity (TFP), supply-side disruptions, or misallocation of resources across firms, with a potential recent downturn.",
+        "citations": [
+          "Chari, Kehoe, & McGrattan (2007)",
+          "Prescott (1986)",
+          "Basu & Fernald (2002)"
+        ],
+        "reasoning": "The high f-statistic indicates that movements in the Efficiency wedge are highly correlated with observed output fluctuations. However, the small positive average deviation contrasts with a significantly negative current deviation. This suggests periods of positive efficiency shocks, perhaps early in the window, but with a recent deterioration in underlying productivity or an increase in resource misallocation that is now actively dragging on output."
+      },
+      {
+        "wedge": "Investment",
+        "mechanism": "Distortions to capital accumulation decisions, such as elevated capital adjustment costs, financial frictions, or heightened uncertainty impacting firms' desire to invest.",
+        "citations": [
+          "Bernanke, Gertler, & Gilchrist (1999)",
+          "Hayashi (1982)",
+          "Chari, Kehoe, & McGrattan (2007)"
+        ],
+        "reasoning": "While the Investment wedge showed a minor positive average impact over the window, its currently significantly negative deviation suggests that recent periods have been marked by disincentives to investment. This could be driven by a tightening of financial conditions, increased perceived risk, or higher costs of capital, which constrain firms' ability or willingness to undertake new capital projects."
+      },
+      {
+        "wedge": "Government",
+        "mechanism": "Government consumption or investment decisions and distortionary taxes that influence aggregate output.",
+        "citations": [
+          "Barro (1989)",
+          "Christiano & Eichenbaum (1992)"
+        ],
+        "reasoning": "A near-zero mean deviation implies that, on average, the net effect of government fiscal policy on output was balanced over the evaluation window. However, a currently below-mean deviation suggests that recent government actions, possibly reduced spending or increased taxes, are exerting a mild contractionary influence on the economy."
+      }
+    ],
+    "what_to_watch": [
+      {
+        "mechanism": "Labor market frictions and disincentives",
+        "indicator": "Unemployment rate, JOLTS data (job openings, hires, quits), labor force participation rate, average hourly earnings, unit labor costs, and changes in labor market regulations or social benefits."
+      },
+      {
+        "mechanism": "Productivity and resource allocation",
+        "indicator": "Total Factor Productivity (TFP) growth, multi-factor productivity, capacity utilization rates, industrial production, supply chain pressure indices, R&D spending, and measures of business dynamism."
+      },
+      {
+        "mechanism": "Investment distortions and financial conditions",
+        "indicator": "Business fixed investment (equipment, structures, intellectual property), corporate bond spreads, commercial and industrial loan growth, Senior Loan Officer Opinion Survey results, real interest rates, and business confidence surveys."
+      },
+      {
+        "mechanism": "Fiscal policy stance",
+        "indicator": "Government consumption and gross investment, federal and state tax receipts, budget deficit/surplus figures, and legislative updates on fiscal stimulus or austerity measures."
+      }
+    ]
+  }
 }
