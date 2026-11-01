@@ -1,28 +1,28 @@
 {
   "quarter": "2025Q4",
-  "macro_quarter": "2026Q2",
+  "macro_quarter": "2026Q3",
   "macro_overview": {
-    "gdp_growth_qoq": 0.005455,
+    "gdp_growth_qoq": 0.008394,
     "gdp_growth_yoy": -0.0161,
     "components": {
       "consumption": {
         "growth_qoq": 0.009368,
-        "contribution_to_gdp": 2.51
+        "contribution_to_gdp": 2.52
       },
       "investment": {
-        "growth_qoq": 0.011307,
-        "contribution_to_gdp": 0.82
+        "growth_qoq": 0.045324,
+        "contribution_to_gdp": 3.27
       },
       "government": {
-        "growth_qoq": -0.00025,
-        "contribution_to_gdp": -0.01
+        "growth_qoq": 0.012995,
+        "contribution_to_gdp": 0.9
       },
       "exports": {
-        "growth_qoq": 0.012272,
-        "contribution_to_gdp": -1.1
+        "growth_qoq": -0.014565,
+        "contribution_to_gdp": -3.32
       },
       "imports": {
-        "growth_qoq": 0.030112,
+        "growth_qoq": 0.04598,
         "contribution_to_gdp": 0
       }
     },
@@ -34,14 +34,6 @@
   },
   "time_series": {
     "demand_contributions": [
-      {
-        "quarter": "2024Q3",
-        "A_Consumption": 2.48,
-        "B_Investment": 0.57,
-        "C_Government": 0.89,
-        "D_Exports": -0.78,
-        "Total GDP Growth": 3.2
-      },
       {
         "quarter": "2024Q4",
         "A_Consumption": 2.84,
@@ -97,6 +89,14 @@
         "C_Government": -0.01,
         "D_Exports": -1.1,
         "Total GDP Growth": 2.2
+      },
+      {
+        "quarter": "2026Q3",
+        "A_Consumption": 2.52,
+        "B_Investment": 3.27,
+        "C_Government": 0.9,
+        "D_Exports": -3.32,
+        "Total GDP Growth": 3.4
       }
     ],
     "supply_contributions": []
@@ -125,7 +125,7 @@
       }
     },
     "f_statistics": {
-      "efficiency": 0.71,
+      "efficiency": 0.7,
       "labor": 0.06,
       "investment": 0.1,
       "government": 0.13
@@ -230,63 +230,61 @@
     ]
   },
   "hypothesis_layer": {
-    "pattern_identification": "The US economy between 2023Q1 and 2025Q4 experienced relatively contained output fluctuations, with an observed data range of 1.6. The primary driver of average output deviation over this period was a sustained contractionary pull from the Labor wedge, averaging -0.4 below baseline. This drag was partially offset by minor positive average contributions of +0.1 from both the Efficiency and Investment wedges, indicating some underlying strength that counteracted the labor market pressures. The Government wedge maintained a neutral average impact. While the Efficiency wedge accounted for the largest share of output fluctuation (f-statistic of 0.71), its net effect on the average level of output was only marginally positive, suggesting its movements closely tracked output but its overall average contribution was limited. The collective negative current standard deviations across all wedges indicate a general weakening trend by the end of the window, with Efficiency and Labor notably below their means.",
+    "pattern_identification": "The US economy, from 2023Q1 to 2025Q4, exhibited a persistent net contractionary pull from the labor wedge, which systematically averaged below its baseline and exerted a discernible downward force on output. In contrast, the Efficiency, Investment, and Government wedges showed average impacts on output that were largely balanced or neutral across the evaluation window. Although the Efficiency wedge registered the highest f-statistic, indicating its strong co-movement with observed output fluctuations, its near-zero mean deviation signifies that its net effect over the period was not distinctly expansionary or contractionary. This period is characterized less by large offsetting forces from multiple wedges, and more by a distinct average drag originating from the labor market.",
     "candidate_mechanisms": [
       {
         "wedge": "Labor",
-        "mechanism": "Persistent labor market frictions, disincentives to work or hire, or structural shifts reducing effective labor input.",
+        "mechanism": "The sustained negative average pull from the labor wedge suggests underlying frictions or disincentives that prevent labor input from reaching its efficient level. This could stem from increased search and matching frictions, elevated unemployment duration, skill mismatches, or policy-induced disincentives (e.g., generous unemployment benefits, higher effective labor taxes) that depress labor force participation or average hours worked.",
         "citations": [
           "Mortensen & Pissarides (1994)",
-          "Shimer (2005)"
+          "Shimer (2005)",
+          "Hall (2005)"
         ],
-        "reasoning": "A significant and sustained negative mean deviation for the Labor wedge, coupled with a currently below-mean deviation, points to factors increasing the effective cost of labor or reducing its supply/utilization. This could stem from increased matching inefficiencies, shifts in labor taxation, or changes in the marginal rate of substitution between consumption and leisure."
+        "reasoning": "A negative mean deviation indicates that, on average, the labor wedge pulled output below its potential across the window. This is consistent with models where labor market imperfections lead to suboptimal employment and output levels, implying either a decline in labor demand or an increase in effective costs of supplying labor."
       },
       {
         "wedge": "Efficiency",
-        "mechanism": "Fluctuations in total factor productivity (TFP), supply-side disruptions, or misallocation of resources across firms, with a potential recent downturn.",
+        "mechanism": "Despite its high f-statistic showing strong correlation with output fluctuations, the efficiency wedge's near-zero mean deviation indicates that, on average, its positive and negative impacts across the evaluation window largely balanced out. While the current deviation is significantly negative, this suggests that any efficiency-driven boosts were offset by slowdowns, leading to no sustained net impact over the entire period. This pattern could arise from volatile but ultimately neutral aggregate productivity shocks, or temporary supply chain disruptions that later resolved.",
         "citations": [
           "Chari, Kehoe, & McGrattan (2007)",
-          "Prescott (1986)",
-          "Basu & Fernald (2002)"
+          "Prescott (1986)"
         ],
-        "reasoning": "The high f-statistic indicates that movements in the Efficiency wedge are highly correlated with observed output fluctuations. However, the small positive average deviation contrasts with a significantly negative current deviation. This suggests periods of positive efficiency shocks, perhaps early in the window, but with a recent deterioration in underlying productivity or an increase in resource misallocation that is now actively dragging on output."
+        "reasoning": "The high f-statistic implies the efficiency wedge moved closely with output. However, a balanced mean deviation signifies that the wedge did not, on average, push output above or below its baseline, instead oscillating around it. This suggests that despite being a significant driver of short-term volatility, its net contribution over the 7-quarter window was neutral."
       },
       {
         "wedge": "Investment",
-        "mechanism": "Distortions to capital accumulation decisions, such as elevated capital adjustment costs, financial frictions, or heightened uncertainty impacting firms' desire to invest.",
+        "mechanism": "The negligible mean deviation for the investment wedge implies that, on average, financial market imperfections or investment-specific shocks did not exert a sustained net expansionary or contractionary force on output. While the wedge is currently below its mean, its dynamic path over the window saw periods of low investment offset by more robust activity, or its effects on output were not persistent.",
         "citations": [
           "Bernanke, Gertler, & Gilchrist (1999)",
-          "Hayashi (1982)",
-          "Chari, Kehoe, & McGrattan (2007)"
+          "Jermann & Quadrini (2012)"
         ],
-        "reasoning": "While the Investment wedge showed a minor positive average impact over the window, its currently significantly negative deviation suggests that recent periods have been marked by disincentives to investment. This could be driven by a tightening of financial conditions, increased perceived risk, or higher costs of capital, which constrain firms' ability or willingness to undertake new capital projects."
+        "reasoning": "A near-zero mean deviation indicates that the average impact of the investment wedge on output over the window was balanced, suggesting that any investment-related booms or busts were either short-lived or averaged out, resulting in no discernible net pull."
       },
       {
         "wedge": "Government",
-        "mechanism": "Government consumption or investment decisions and distortionary taxes that influence aggregate output.",
+        "mechanism": "The perfectly balanced mean deviation indicates that government fiscal policy, through its spending or distortionary taxes, had no net average expansionary or contractionary effect on output over the evaluation period. This implies that any stimulative fiscal actions were either matched by contractionary ones or had negligible impact within the window.",
         "citations": [
-          "Barro (1989)",
-          "Christiano & Eichenbaum (1992)"
+          "Barro (1981)"
         ],
-        "reasoning": "A near-zero mean deviation implies that, on average, the net effect of government fiscal policy on output was balanced over the evaluation window. However, a currently below-mean deviation suggests that recent government actions, possibly reduced spending or increased taxes, are exerting a mild contractionary influence on the economy."
+        "reasoning": "A zero mean deviation directly implies that the government wedge, on average, did not contribute a net positive or negative pull to output, meaning its overall influence was neutral across the evaluation window."
       }
     ],
     "what_to_watch": [
       {
-        "mechanism": "Labor market frictions and disincentives",
-        "indicator": "Unemployment rate, JOLTS data (job openings, hires, quits), labor force participation rate, average hourly earnings, unit labor costs, and changes in labor market regulations or social benefits."
+        "mechanism": "Labor market frictions/disincentives",
+        "indicator": "Unemployment rate, labor force participation rate, JOLTS job openings and hires, average weekly hours worked, wage growth, quit rates, and surveys on labor market sentiment."
       },
       {
-        "mechanism": "Productivity and resource allocation",
-        "indicator": "Total Factor Productivity (TFP) growth, multi-factor productivity, capacity utilization rates, industrial production, supply chain pressure indices, R&D spending, and measures of business dynamism."
+        "mechanism": "Aggregate productivity/efficiency",
+        "indicator": "Measures of Total Factor Productivity (TFP) growth, capacity utilization rates, supply chain pressure indices, corporate profit margins, and business investment in R&D."
       },
       {
-        "mechanism": "Investment distortions and financial conditions",
-        "indicator": "Business fixed investment (equipment, structures, intellectual property), corporate bond spreads, commercial and industrial loan growth, Senior Loan Officer Opinion Survey results, real interest rates, and business confidence surveys."
+        "mechanism": "Financial conditions and investment sentiment",
+        "indicator": "Business fixed investment (structures, equipment, intellectual property), corporate bond spreads, bank lending standards (e.g., Senior Loan Officer Opinion Survey), capital goods orders, and various business confidence indicators."
       },
       {
         "mechanism": "Fiscal policy stance",
-        "indicator": "Government consumption and gross investment, federal and state tax receipts, budget deficit/surplus figures, and legislative updates on fiscal stimulus or austerity measures."
+        "indicator": "Government consumption and gross investment, federal budget balance, legislative changes to tax policy or spending programs, and public debt-to-GDP ratio."
       }
     ]
   }
