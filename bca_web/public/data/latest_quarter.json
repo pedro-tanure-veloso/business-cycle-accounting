@@ -2,34 +2,34 @@
   "quarter": "2025Q4",
   "macro_quarter": "2026Q3",
   "macro_overview": {
-    "gdp_growth_qoq": 0.008394,
-    "gdp_growth_yoy": -0.0161,
+    "gdp_growth_qoq": 0.010581,
+    "gdp_growth_yoy": -0.0147,
     "components": {
       "consumption": {
-        "growth_qoq": 0.009368,
-        "contribution_to_gdp": 2.52
+        "growth_qoq": 0.010339,
+        "contribution_to_gdp": 2.78
       },
       "investment": {
-        "growth_qoq": 0.045324,
-        "contribution_to_gdp": 3.27
+        "growth_qoq": 0.05183,
+        "contribution_to_gdp": 3.74
       },
       "government": {
-        "growth_qoq": 0.012995,
-        "contribution_to_gdp": 0.9
+        "growth_qoq": 0.013955,
+        "contribution_to_gdp": 0.97
       },
       "exports": {
-        "growth_qoq": -0.014565,
-        "contribution_to_gdp": -3.32
+        "growth_qoq": -0.013782,
+        "contribution_to_gdp": -3.21
       },
       "imports": {
-        "growth_qoq": 0.04598,
+        "growth_qoq": 0.044886,
         "contribution_to_gdp": 0
       }
     },
     "historical_percentiles": {
-      "gdp": 60,
-      "investment": 57,
-      "consumption": 51
+      "gdp": 62,
+      "investment": 59,
+      "consumption": 53
     }
   },
   "time_series": {
@@ -92,11 +92,11 @@
       },
       {
         "quarter": "2026Q3",
-        "A_Consumption": 2.52,
-        "B_Investment": 3.27,
-        "C_Government": 0.9,
-        "D_Exports": -3.32,
-        "Total GDP Growth": 3.4
+        "A_Consumption": 2.78,
+        "B_Investment": 3.74,
+        "C_Government": 0.97,
+        "D_Exports": -3.21,
+        "Total GDP Growth": 4.3
       }
     ],
     "supply_contributions": []
@@ -104,31 +104,31 @@
   "wedge_decomposition": {
     "current_levels": {
       "efficiency": {
-        "sd_from_mean": -1.41,
+        "sd_from_mean": -1.4,
         "percentile": 0,
         "trend": "worsened"
       },
       "labor": {
-        "sd_from_mean": -1.03,
-        "percentile": 17,
+        "sd_from_mean": -1.04,
+        "percentile": 15,
         "trend": "improved"
       },
       "investment": {
-        "sd_from_mean": -0.93,
-        "percentile": 7,
+        "sd_from_mean": -0.91,
+        "percentile": 9,
         "trend": "improved"
       },
       "government": {
-        "sd_from_mean": -0.43,
+        "sd_from_mean": -0.41,
         "percentile": 35,
         "trend": "improved"
       }
     },
     "f_statistics": {
-      "efficiency": 0.7,
+      "efficiency": 0.67,
       "labor": 0.06,
-      "investment": 0.1,
-      "government": 0.13
+      "investment": 0.12,
+      "government": 0.14
     },
     "cf_time_series": [
       {
@@ -141,151 +141,93 @@
       },
       {
         "quarter": "2023Q2",
-        "Data": 99.74,
-        "Efficiency": 99.9,
-        "Labor": 99.74,
-        "Investment": 100.14,
+        "Data": 99.78,
+        "Efficiency": 99.92,
+        "Labor": 99.77,
+        "Investment": 100.13,
         "Government": 99.92
       },
       {
         "quarter": "2023Q3",
-        "Data": 100.04,
-        "Efficiency": 100.09,
-        "Labor": 99.52,
-        "Investment": 100.24,
+        "Data": 100.1,
+        "Efficiency": 100.12,
+        "Labor": 99.57,
+        "Investment": 100.22,
         "Government": 100.12
       },
       {
         "quarter": "2023Q4",
-        "Data": 100.19,
-        "Efficiency": 100.29,
-        "Labor": 99.47,
-        "Investment": 100.19,
-        "Government": 100.12
+        "Data": 100.24,
+        "Efficiency": 100.32,
+        "Labor": 99.51,
+        "Investment": 100.18,
+        "Government": 100.13
       },
       {
         "quarter": "2024Q1",
-        "Data": 99.92,
-        "Efficiency": 100.04,
-        "Labor": 99.39,
-        "Investment": 100.14,
-        "Government": 100.2
+        "Data": 99.95,
+        "Efficiency": 100.06,
+        "Labor": 99.4,
+        "Investment": 100.13,
+        "Government": 100.21
       },
       {
         "quarter": "2024Q2",
-        "Data": 100.28,
-        "Efficiency": 100.63,
+        "Data": 100.3,
+        "Efficiency": 100.64,
         "Labor": 99.29,
         "Investment": 100.11,
         "Government": 100.08
       },
       {
         "quarter": "2024Q3",
-        "Data": 100.57,
-        "Efficiency": 100.83,
-        "Labor": 99.52,
-        "Investment": 100.01,
+        "Data": 100.56,
+        "Efficiency": 100.84,
+        "Labor": 99.5,
+        "Investment": 100.02,
         "Government": 99.98
       },
       {
         "quarter": "2024Q4",
-        "Data": 100.75,
-        "Efficiency": 101.02,
-        "Labor": 99.64,
-        "Investment": 99.79,
-        "Government": 100.04
+        "Data": 100.71,
+        "Efficiency": 101.03,
+        "Labor": 99.6,
+        "Investment": 99.8,
+        "Government": 100.03
       },
       {
         "quarter": "2025Q1",
-        "Data": 99.92,
-        "Efficiency": 99.79,
-        "Labor": 100.4,
-        "Investment": 100.16,
-        "Government": 99.28
+        "Data": 99.88,
+        "Efficiency": 99.8,
+        "Labor": 100.35,
+        "Investment": 100.17,
+        "Government": 99.27
       },
       {
         "quarter": "2025Q2",
-        "Data": 99.9,
-        "Efficiency": 99.58,
-        "Labor": 99.83,
+        "Data": 99.91,
+        "Efficiency": 99.61,
+        "Labor": 99.82,
         "Investment": 100.09,
         "Government": 100.07
       },
       {
         "quarter": "2025Q3",
-        "Data": 99.78,
-        "Efficiency": 99.82,
-        "Labor": 99.2,
-        "Investment": 100.15,
-        "Government": 100.26
+        "Data": 99.86,
+        "Efficiency": 99.87,
+        "Labor": 99.24,
+        "Investment": 100.12,
+        "Government": 100.27
       },
       {
         "quarter": "2025Q4",
-        "Data": 99.13,
-        "Efficiency": 98.99,
-        "Labor": 99.43,
-        "Investment": 100.28,
-        "Government": 100.05
+        "Data": 99.23,
+        "Efficiency": 99.05,
+        "Labor": 99.49,
+        "Investment": 100.25,
+        "Government": 100.06
       }
     ]
   },
-  "hypothesis_layer": {
-    "pattern_identification": "The US economy, from 2023Q1 to 2025Q4, exhibited a persistent net contractionary pull from the labor wedge, which systematically averaged below its baseline and exerted a discernible downward force on output. In contrast, the Efficiency, Investment, and Government wedges showed average impacts on output that were largely balanced or neutral across the evaluation window. Although the Efficiency wedge registered the highest f-statistic, indicating its strong co-movement with observed output fluctuations, its near-zero mean deviation signifies that its net effect over the period was not distinctly expansionary or contractionary. This period is characterized less by large offsetting forces from multiple wedges, and more by a distinct average drag originating from the labor market.",
-    "candidate_mechanisms": [
-      {
-        "wedge": "Labor",
-        "mechanism": "The sustained negative average pull from the labor wedge suggests underlying frictions or disincentives that prevent labor input from reaching its efficient level. This could stem from increased search and matching frictions, elevated unemployment duration, skill mismatches, or policy-induced disincentives (e.g., generous unemployment benefits, higher effective labor taxes) that depress labor force participation or average hours worked.",
-        "citations": [
-          "Mortensen & Pissarides (1994)",
-          "Shimer (2005)",
-          "Hall (2005)"
-        ],
-        "reasoning": "A negative mean deviation indicates that, on average, the labor wedge pulled output below its potential across the window. This is consistent with models where labor market imperfections lead to suboptimal employment and output levels, implying either a decline in labor demand or an increase in effective costs of supplying labor."
-      },
-      {
-        "wedge": "Efficiency",
-        "mechanism": "Despite its high f-statistic showing strong correlation with output fluctuations, the efficiency wedge's near-zero mean deviation indicates that, on average, its positive and negative impacts across the evaluation window largely balanced out. While the current deviation is significantly negative, this suggests that any efficiency-driven boosts were offset by slowdowns, leading to no sustained net impact over the entire period. This pattern could arise from volatile but ultimately neutral aggregate productivity shocks, or temporary supply chain disruptions that later resolved.",
-        "citations": [
-          "Chari, Kehoe, & McGrattan (2007)",
-          "Prescott (1986)"
-        ],
-        "reasoning": "The high f-statistic implies the efficiency wedge moved closely with output. However, a balanced mean deviation signifies that the wedge did not, on average, push output above or below its baseline, instead oscillating around it. This suggests that despite being a significant driver of short-term volatility, its net contribution over the 7-quarter window was neutral."
-      },
-      {
-        "wedge": "Investment",
-        "mechanism": "The negligible mean deviation for the investment wedge implies that, on average, financial market imperfections or investment-specific shocks did not exert a sustained net expansionary or contractionary force on output. While the wedge is currently below its mean, its dynamic path over the window saw periods of low investment offset by more robust activity, or its effects on output were not persistent.",
-        "citations": [
-          "Bernanke, Gertler, & Gilchrist (1999)",
-          "Jermann & Quadrini (2012)"
-        ],
-        "reasoning": "A near-zero mean deviation indicates that the average impact of the investment wedge on output over the window was balanced, suggesting that any investment-related booms or busts were either short-lived or averaged out, resulting in no discernible net pull."
-      },
-      {
-        "wedge": "Government",
-        "mechanism": "The perfectly balanced mean deviation indicates that government fiscal policy, through its spending or distortionary taxes, had no net average expansionary or contractionary effect on output over the evaluation period. This implies that any stimulative fiscal actions were either matched by contractionary ones or had negligible impact within the window.",
-        "citations": [
-          "Barro (1981)"
-        ],
-        "reasoning": "A zero mean deviation directly implies that the government wedge, on average, did not contribute a net positive or negative pull to output, meaning its overall influence was neutral across the evaluation window."
-      }
-    ],
-    "what_to_watch": [
-      {
-        "mechanism": "Labor market frictions/disincentives",
-        "indicator": "Unemployment rate, labor force participation rate, JOLTS job openings and hires, average weekly hours worked, wage growth, quit rates, and surveys on labor market sentiment."
-      },
-      {
-        "mechanism": "Aggregate productivity/efficiency",
-        "indicator": "Measures of Total Factor Productivity (TFP) growth, capacity utilization rates, supply chain pressure indices, corporate profit margins, and business investment in R&D."
-      },
-      {
-        "mechanism": "Financial conditions and investment sentiment",
-        "indicator": "Business fixed investment (structures, equipment, intellectual property), corporate bond spreads, bank lending standards (e.g., Senior Loan Officer Opinion Survey), capital goods orders, and various business confidence indicators."
-      },
-      {
-        "mechanism": "Fiscal policy stance",
-        "indicator": "Government consumption and gross investment, federal budget balance, legislative changes to tax policy or spending programs, and public debt-to-GDP ratio."
-      }
-    ]
-  }
+  "hypothesis_layer": {}
 }
