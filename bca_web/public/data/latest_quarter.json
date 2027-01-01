@@ -6,23 +6,23 @@
     "gdp_growth_yoy": -0.0147,
     "components": {
       "consumption": {
-        "growth_qoq": 0.010339,
-        "contribution_to_gdp": 2.78
+        "growth_qoq": 0.009611,
+        "contribution_to_gdp": 2.64
       },
       "investment": {
-        "growth_qoq": 0.05183,
-        "contribution_to_gdp": 3.74
+        "growth_qoq": 0.052688,
+        "contribution_to_gdp": 3.8
       },
       "government": {
-        "growth_qoq": 0.013955,
-        "contribution_to_gdp": 0.97
+        "growth_qoq": 0.013715,
+        "contribution_to_gdp": 0.95
       },
       "exports": {
-        "growth_qoq": -0.013782,
-        "contribution_to_gdp": -3.21
+        "growth_qoq": -0.013001,
+        "contribution_to_gdp": -3.14
       },
       "imports": {
-        "growth_qoq": 0.044886,
+        "growth_qoq": 0.044228,
         "contribution_to_gdp": 0
       }
     },
@@ -92,10 +92,10 @@
       },
       {
         "quarter": "2026Q3",
-        "A_Consumption": 2.78,
-        "B_Investment": 3.74,
-        "C_Government": 0.97,
-        "D_Exports": -3.21,
+        "A_Consumption": 2.64,
+        "B_Investment": 3.8,
+        "C_Government": 0.95,
+        "D_Exports": -3.14,
         "Total GDP Growth": 4.3
       }
     ],
@@ -128,7 +128,7 @@
       "efficiency": 0.67,
       "labor": 0.06,
       "investment": 0.12,
-      "government": 0.14
+      "government": 0.15
     },
     "cf_time_series": [
       {
@@ -151,7 +151,7 @@
         "quarter": "2023Q3",
         "Data": 100.1,
         "Efficiency": 100.12,
-        "Labor": 99.57,
+        "Labor": 99.56,
         "Investment": 100.22,
         "Government": 100.12
       },
@@ -159,9 +159,9 @@
         "quarter": "2023Q4",
         "Data": 100.24,
         "Efficiency": 100.32,
-        "Labor": 99.51,
+        "Labor": 99.5,
         "Investment": 100.18,
-        "Government": 100.13
+        "Government": 100.12
       },
       {
         "quarter": "2024Q1",
@@ -169,13 +169,13 @@
         "Efficiency": 100.06,
         "Labor": 99.4,
         "Investment": 100.13,
-        "Government": 100.21
+        "Government": 100.2
       },
       {
         "quarter": "2024Q2",
         "Data": 100.3,
-        "Efficiency": 100.64,
-        "Labor": 99.29,
+        "Efficiency": 100.65,
+        "Labor": 99.28,
         "Investment": 100.11,
         "Government": 100.08
       },
@@ -191,14 +191,14 @@
         "quarter": "2024Q4",
         "Data": 100.71,
         "Efficiency": 101.03,
-        "Labor": 99.6,
+        "Labor": 99.59,
         "Investment": 99.8,
         "Government": 100.03
       },
       {
         "quarter": "2025Q1",
         "Data": 99.88,
-        "Efficiency": 99.8,
+        "Efficiency": 99.79,
         "Labor": 100.35,
         "Investment": 100.17,
         "Government": 99.27
@@ -216,7 +216,7 @@
         "Data": 99.86,
         "Efficiency": 99.87,
         "Labor": 99.24,
-        "Investment": 100.12,
+        "Investment": 100.13,
         "Government": 100.27
       },
       {
@@ -229,5 +229,36 @@
       }
     ]
   },
-  "hypothesis_layer": {}
+  "hypothesis_layer": {
+    "pattern_identification": "During the 2023Q1 to 2025Q4 evaluation window characterized by a relatively flat output range of 1.5, the business cycle accounting narrative is defined by notable offsetting mean deviations rather than a single dominant driver. While the efficiency wedge superficially claims the highest f-statistic (0.67), this is largely an artifact of the flat-data regime where the wedge closest to zero net impact minimizes inverse-SSR. The true underlying structural dynamics are revealed by the mean deviations: the labor wedge exerts a significant negative net pull (-0.4) across the window, which is counterbalanced by positive contributions from the investment (+0.1) and efficiency (+0.1) wedges, while the government wedge remains entirely neutral (0.0).",
+    "candidate_mechanisms": [
+      {
+        "wedge": "Labor",
+        "mechanism": "Search and matching frictions combined with labor market structural shifts depressing employment despite stabilizing output.",
+        "citations": [
+          "Mortensen (1994)",
+          "Hall (2005)"
+        ],
+        "reasoning": "The persistent negative mean deviation of the labor wedge points to ongoing frictions in worker-job allocations and wage pressures, which act as a persistent drag on potential output relative to baseline."
+      },
+      {
+        "wedge": "Investment",
+        "mechanism": "Financial accelerator dynamics and capital adjustment costs driving resilient investment counterbalancing labor market sluggishness.",
+        "citations": [
+          "Bernanke (1999)"
+        ],
+        "reasoning": "The positive mean deviation for the investment wedge indicates that despite tighter monetary conditions, financing constraints did not bite severely enough to collapse capital accumulation, supporting output on average."
+      }
+    ],
+    "what_to_watch": [
+      {
+        "mechanism": "Search and matching frictions",
+        "indicator": "Job openings-to-unemployed workers ratio (V/U ratio) and the quits rate from JOLTS."
+      },
+      {
+        "mechanism": "Financial accelerator and capital costs",
+        "indicator": "Nonfinancial corporate credit spreads and net percentage of domestic banks tightening standards for commercial and industrial loans."
+      }
+    ]
+  }
 }
